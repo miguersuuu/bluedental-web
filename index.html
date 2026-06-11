@@ -1,0 +1,1561 @@
+<!DOCTYPE html>
+<html class="light" lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Clínica Bluedental | Tu Dentista en el Guinardó, Barcelona</title>
+    <meta content="Especialistas en implantes, ortodoncia y diseño de sonrisa en el corazón del Guinardó. Tecnología de vanguardia y atención personalizada." name="description">
+    
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS with Forms and Container Queries -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed": "#ffdcc6",
+                        "tertiary": "#904700",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb785",
+                        "on-primary-fixed": "#001d36",
+                        "on-surface": "#191c1e",
+                        "error-container": "#ffdad6",
+                        "inverse-primary": "#9fcaff",
+                        "primary-fixed": "#d2e4ff",
+                        "inverse-surface": "#2d3133",
+                        "secondary": "#536069",
+                        "on-primary-container": "#fbfbff",
+                        "surface-container-lowest": "#ffffff",
+                        "deep-ocean": "#009BDC",
+                        "on-secondary-fixed": "#101d25",
+                        "on-background": "#191c1e",
+                        "surface-tint": "#0061a5",
+                        "on-error": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "surface-container-high": "#e6e8ea",
+                        "secondary-fixed-dim": "#bac8d3",
+                        "secondary-fixed": "#d6e4ef",
+                        "surface": "#f7f9fb",
+                        "outline": "#717783",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed-dim": "#9fcaff",
+                        "on-primary-fixed-variant": "#00497e",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#eff1f3",
+                        "outline-variant": "#c0c7d3",
+                        "tertiary-container": "#b55b00",
+                        "on-secondary-fixed-variant": "#3b4851",
+                        "bright-sky": "#4DC9FF",
+                        "on-secondary-container": "#59666f",
+                        "error": "#ba1a1a",
+                        "primary-container": "#0077c8",
+                        "on-tertiary-fixed-variant": "#713700",
+                        "surface-dim": "#d8dadc",
+                        "surface-bright": "#f7f9fb",
+                        "primary": "#005e9f",
+                        "on-tertiary-container": "#fffaf9",
+                        "surface-variant": "#e0e3e5",
+                        "surface-container": "#eceef0",
+                        "on-tertiary-fixed": "#301400",
+                        "slate-grey": "#64748B",
+                        "secondary-container": "#d6e4ef",
+                        "surface-container-low": "#f2f4f6",
+                        "background": "#f7f9fb",
+                        "on-surface-variant": "#404751"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "base": "8px",
+                        "margin-mobile": "20px",
+                        "section-gap": "120px",
+                        "margin-desktop": "64px",
+                        "gutter": "24px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Montserrat"],
+                        "label-sm": ["DM Sans"],
+                        "label-md": ["DM Sans"],
+                        "headline-md": ["Montserrat"],
+                        "display-lg": ["Montserrat"],
+                        "body-lg": ["DM Sans"],
+                        "body-md": ["DM Sans"],
+                        "headline-lg": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "label-sm": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "display-lg": ["56px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .dark .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #005e9f, #4DC9FF);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        /* Custom scroll reveal styling */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Pulse for current time slot in modal */
+        .time-slot-active {
+            border-color: #005e9f;
+            background-color: rgba(0, 94, 159, 0.1);
+        }
+        .dark .time-slot-active {
+            border-color: #4DC9FF;
+            background-color: rgba(77, 201, 255, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed transition-colors duration-300 dark:bg-slate-950 dark:text-slate-100">
+
+<!-- Toast Notification Container -->
+<div id="toast-container" class="fixed top-24 right-6 z-[110] flex flex-col gap-3 max-w-sm pointer-events-none"></div>
+
+<!-- TopNavBar -->
+<header id="main-header" class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-outline-variant/30 dark:border-slate-800 shadow-sm transition-all duration-300">
+    <nav class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+        <a class="flex items-center gap-2" href="#inicio">
+            <!-- Clinica Bluedental Logo -->
+            <div class="flex items-center gap-3">
+                <img alt="Clínica Bluedental Logo" class="h-10 md:h-12 w-auto object-contain dark:brightness-110" src="https://lh3.googleusercontent.com/aida/AP1WRLthuhagtqYTJLlFanx22ZHIjzR0bTBI2oKVBA2gx2tWrsWp-WQG-8rm8TkawxDrO3mPZGiCeyNfoMA8DJhyPCw16Y3DoNAhVcK82gfrTx90H89mqQ8Te29RVqpd54-TuefzVNGc8zxjScrn3Cse7YG-dXg4DA7dpQ7ppZUtUdDUvo4DJvjITS6Egn9CXXCN9xjyDw2L454bFPoJq4ACpMgcMUEUQKQrncJjeSk4yeTiW4rzfNOVqHUCWSXf">
+            </div>
+        </a>
+        
+        <!-- Desktop Navigation links -->
+        <div class="hidden md:flex items-center gap-8" id="desktop-nav">
+            <a class="nav-link font-label-md text-label-md text-primary dark:text-bright-sky font-bold border-b-2 border-primary dark:border-bright-sky transition-all duration-300 py-1" href="#inicio">Inicio</a>
+            <a class="nav-link font-label-md text-label-md text-on-surface-variant dark:text-slate-300 hover:text-primary dark:hover:text-bright-sky transition-all duration-300 py-1" href="#tratamientos">Tratamientos</a>
+            <a class="nav-link font-label-md text-label-md text-on-surface-variant dark:text-slate-300 hover:text-primary dark:hover:text-bright-sky transition-all duration-300 py-1" href="#sobre-nosotros">Sobre Nosotros</a>
+            <a class="nav-link font-label-md text-label-md text-on-surface-variant dark:text-slate-300 hover:text-primary dark:hover:text-bright-sky transition-all duration-300 py-1" href="#contacto">Contacto</a>
+        </div>
+        
+        <!-- Header Right Utilities -->
+        <div class="flex items-center gap-4">
+            <!-- Theme Toggle Button -->
+            <button onclick="toggleTheme()" class="text-on-surface-variant dark:text-slate-300 hover:text-primary dark:hover:text-bright-sky p-2 rounded-full hover:bg-primary/5 dark:hover:bg-white/5 transition-all duration-300" aria-label="Cambiar tema">
+                <span id="theme-icon" class="material-symbols-outlined select-none">dark_mode</span>
+            </button>
+            
+            <a class="hidden sm:flex items-center gap-2 text-on-surface-variant dark:text-slate-300 hover:text-primary dark:hover:text-bright-sky transition-colors" href="tel:+34931927406">
+                <span class="material-symbols-outlined">call</span>
+                <span class="font-label-md text-label-md">931 92 74 06</span>
+            </a>
+            
+            <button onclick="openBookingModal()" class="bg-primary hover:bg-primary-container text-white px-6 py-2.5 rounded-full font-label-md text-label-md font-bold transition-all hover:scale-105 active:scale-95 shadow-md dark:bg-primary-container dark:hover:bg-primary">
+                Pedir Cita
+            </button>
+        </div>
+    </nav>
+</header>
+
+<main class="pt-20">
+    <!-- Hero Section -->
+    <section id="inicio" class="relative min-h-[90vh] flex items-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-gradient-to-r from-background via-background/60 to-transparent dark:from-slate-950 dark:via-slate-950/75 dark:to-transparent z-10"></div>
+            <img class="w-full h-full object-cover select-none" alt="Interior moderno de la Clínica Bluedental en el Guinardó, Barcelona" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCckSVuxnf8wiC-WUgGjggb2AKBGeNEm9xyE1bg4drdjbL1YsQQYRXT3pd-gKM7GJg4UQ9631lTK76XiadKrvwS6PrdxOeBKIcAJrNUVyTK5WnHoIZtGmYLbEn21bveeXQ8QskaZxne_fsWc_L83HHxhwZi9aeofb2bZwwsDvaAEI8ua5dyUoLQkT9_LILcRy7hHWB2IRhSLkse1-MF-nblCmYj1wWaSrEu00cVUXcf9akQs0ZdWGcmIOjxsY68PRnmTP7LO0SgET62">
+        </div>
+        <div class="relative z-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto w-full py-16">
+            <div class="max-w-2xl reveal active">
+                <span class="bg-primary-fixed text-on-primary-fixed dark:bg-slate-800 dark:text-bright-sky px-4 py-1.5 rounded-full font-label-sm text-label-sm uppercase tracking-widest mb-6 inline-block font-semibold">Tu Dentista de Confianza</span>
+                <h1 class="font-display-lg text-display-lg md:text-5xl lg:text-6xl text-on-surface dark:text-white mb-6 leading-tight font-bold">Tu sonrisa en el corazón del Guinardó merece <span class="text-gradient font-extrabold">la excelencia</span></h1>
+                <p class="font-body-lg text-body-lg text-on-surface-variant dark:text-slate-300 mb-10 max-w-lg">
+                    En Clínica Bluedental combinamos la tecnología de vanguardia con un trato humano excepcional. Descubre un nuevo estándar en cuidado dental.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <button onclick="openBookingModal()" class="bg-primary hover:bg-primary-container text-white px-8 py-4 rounded-full font-label-md text-label-md font-bold transition-all hover:scale-105 active:scale-95 shadow-xl flex items-center gap-2 dark:bg-primary-container dark:hover:bg-primary">
+                        Pedir Cita Ahora <span class="material-symbols-outlined">calendar_today</span>
+                    </button>
+                    <a class="bg-surface-container-highest/60 dark:bg-slate-800/80 backdrop-blur-md border border-outline-variant/30 dark:border-slate-700 text-on-surface-variant dark:text-slate-200 px-8 py-4 rounded-full font-label-md text-label-md font-bold transition-all hover:bg-white dark:hover:bg-slate-700 hover:scale-105 flex items-center gap-2" href="https://wa.me/34672142200" target="_blank" rel="noopener noreferrer">
+                        WhatsApp <span class="material-symbols-outlined text-green-500">chat</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats / Trust Logos -->
+    <section class="py-16 bg-white dark:bg-slate-900 border-y border-outline-variant/20 dark:border-slate-800">
+        <div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 items-center text-center">
+                <div class="space-y-2 reveal">
+                    <p class="text-primary dark:text-bright-sky font-headline-lg text-4xl font-bold">+15</p>
+                    <p class="text-on-surface-variant dark:text-slate-400 font-label-md text-label-md uppercase tracking-wide font-medium">Años de Experiencia</p>
+                </div>
+                <div class="space-y-2 reveal" style="transition-delay: 100ms;">
+                    <p class="text-primary dark:text-bright-sky font-headline-lg text-4xl font-bold">+10k</p>
+                    <p class="text-on-surface-variant dark:text-slate-400 font-label-md text-label-md uppercase tracking-wide font-medium">Sonrisas Creadas</p>
+                </div>
+                <div class="space-y-2 reveal" style="transition-delay: 200ms;">
+                    <p class="text-primary dark:text-bright-sky font-headline-lg text-4xl font-bold">100%</p>
+                    <p class="text-on-surface-variant dark:text-slate-400 font-label-md text-label-md uppercase tracking-wide font-medium">Tecnología Digital</p>
+                </div>
+                <div class="space-y-2 reveal" style="transition-delay: 300ms;">
+                    <p class="text-primary dark:text-bright-sky font-headline-lg text-4xl font-bold">★ 4.9</p>
+                    <p class="text-on-surface-variant dark:text-slate-400 font-label-md text-label-md uppercase tracking-wide font-medium">Valoración Media</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Treatments - Bento Grid Style -->
+    <section id="tratamientos" class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+        <div class="text-center mb-16 reveal">
+            <h2 class="font-headline-lg text-3xl md:text-4xl text-on-surface dark:text-white mb-4 font-bold">Servicios Destacados en Clínica Bluedental</h2>
+            <div class="h-1.5 w-20 bg-bright-sky mx-auto rounded-full"></div>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+            <!-- Implantes -->
+            <div class="glass-card group p-8 rounded-lg border border-outline-variant/30 dark:border-slate-800 hover:border-primary/50 dark:hover:border-bright-sky/50 transition-all duration-500 shadow-sm hover:shadow-xl flex flex-col justify-between reveal">
+                <div>
+                    <div class="w-16 h-16 rounded-2xl bg-primary-fixed dark:bg-slate-800 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <span class="material-symbols-outlined text-primary dark:text-bright-sky text-4xl">medical_services</span>
+                    </div>
+                    <h3 class="font-headline-md text-2xl mb-4 text-on-surface dark:text-white font-bold">Implantes Dentales</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant dark:text-slate-300 mb-6 leading-relaxed">Soluciones fijas y duraderas para recuperar tu funcionalidad y estética dental con materiales de alta gama.</p>
+                </div>
+                <button onclick="openBookingModal('Implantes Dentales')" class="text-primary dark:text-bright-sky font-bold flex items-center gap-2 group-hover:gap-4 transition-all w-fit mt-4">
+                    Pedir Cita <span class="material-symbols-outlined">arrow_forward</span>
+                </button>
+            </div>
+            
+            <!-- Estética -->
+            <div class="bg-primary dark:bg-slate-900 group p-8 rounded-lg border border-primary dark:border-slate-800 transition-all duration-500 shadow-lg text-white flex flex-col justify-between reveal" style="transition-delay: 150ms;">
+                <div>
+                    <div class="w-16 h-16 rounded-2xl bg-white/20 dark:bg-slate-850 flex items-center justify-center mb-6 group-hover:rotate-12 transition-transform">
+                        <span class="material-symbols-outlined text-white text-4xl">auto_fix_high</span>
+                    </div>
+                    <h3 class="font-headline-md text-2xl mb-4 text-white font-bold">Estética Dental</h3>
+                    <p class="font-body-md text-body-md text-white/95 mb-6 leading-relaxed">Diseñamos tu sonrisa ideal mediante blanqueamientos, carillas de porcelana y contorneado estético de precisión.</p>
+                </div>
+                <button onclick="openBookingModal('Estética Dental')" class="text-white font-bold flex items-center gap-2 group-hover:gap-4 transition-all w-fit mt-4">
+                    Pedir Cita <span class="material-symbols-outlined">arrow_forward</span>
+                </button>
+            </div>
+            
+            <!-- Ortodoncia -->
+            <div class="glass-card group p-8 rounded-lg border border-outline-variant/30 dark:border-slate-800 hover:border-primary/50 dark:hover:border-bright-sky/50 transition-all duration-500 shadow-sm hover:shadow-xl flex flex-col justify-between reveal" style="transition-delay: 300ms;">
+                <div>
+                    <div class="w-16 h-16 rounded-2xl bg-primary-fixed dark:bg-slate-800 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <span class="material-symbols-outlined text-primary dark:text-bright-sky text-4xl">health_metrics</span>
+                    </div>
+                    <h3 class="font-headline-md text-2xl mb-4 text-on-surface dark:text-white font-bold">Ortodoncia Invisible</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant dark:text-slate-300 mb-6 leading-relaxed">Alinea tus dientes con discreción total. Especialistas en sistemas invisibles para adultos y jóvenes.</p>
+                </div>
+                <button onclick="openBookingModal('Ortodoncia Invisible')" class="text-primary dark:text-bright-sky font-bold flex items-center gap-2 group-hover:gap-4 transition-all w-fit mt-4">
+                    Pedir Cita <span class="material-symbols-outlined">arrow_forward</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="sobre-nosotros" class="py-section-gap bg-surface-container-low dark:bg-slate-900/50 overflow-hidden border-y border-outline-variant/20 dark:border-slate-850">
+        <div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="lg:w-1/2 relative reveal">
+                    <div class="absolute -top-10 -left-10 w-40 h-40 bg-bright-sky/10 rounded-full blur-3xl"></div>
+                    <img class="rounded-lg shadow-2xl relative z-10 aspect-[4/3] object-cover select-none" alt="Unidad de esterilización moderna en la Clínica Bluedental" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMYzEgUQqHzhlf16wbkd5oanJLRaaJhQmHV-ktnhnZUYX8Q8vTTMbHhcEndqzKiKVxhEKDsB3koWIWtUpHjUraE1Aipa58bsqB81OQnYaWzR9O9KZ_9SC37rklubyHmkQSB0wlEAE8_VE59SaYZAkcanlF9EMXbcwW-4cSVaTjYXg6k_t6W3akXzk4QOoEaeyl6QSjKsBUvmp1KFJTNgzCJVbbGUSsqx9pmPKMV_hbZ1waaGXYF6SWSFhFJHOAMwQlM_ymTfIGYlvZ">
+                </div>
+                <div class="lg:w-1/2 reveal" style="transition-delay: 200ms;">
+                    <h2 class="font-headline-lg text-3xl md:text-4xl text-on-surface dark:text-white mb-8 font-bold">Elige la Excelencia en Clínica Bluedental</h2>
+                    <div class="space-y-8">
+                        <div class="flex gap-6 items-start">
+                            <div class="shrink-0 w-12 h-12 rounded-full bg-deep-ocean/10 dark:bg-deep-ocean/20 flex items-center justify-center text-deep-ocean dark:text-bright-sky">
+                                <span class="material-symbols-outlined">person_check</span>
+                            </div>
+                            <div>
+                                <h4 class="font-headline-md text-xl text-on-surface dark:text-white mb-2 font-bold">Atención Personalizada</h4>
+                                <p class="font-body-md text-body-md text-on-surface-variant dark:text-slate-300">No eres un número más. Adaptamos cada tratamiento a tus necesidades específicas y estilo de vida.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-6 items-start">
+                            <div class="shrink-0 w-12 h-12 rounded-full bg-deep-ocean/10 dark:bg-deep-ocean/20 flex items-center justify-center text-deep-ocean dark:text-bright-sky">
+                                <span class="material-symbols-outlined">biotech</span>
+                            </div>
+                            <div>
+                                <h4 class="font-headline-md text-xl text-on-surface dark:text-white mb-2 font-bold">Instalaciones Modernas</h4>
+                                <p class="font-body-md text-body-md text-on-surface-variant dark:text-slate-300">Equipamiento de última generación para diagnósticos más rápidos, precisos y tratamientos indoloros.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-6 items-start">
+                            <div class="shrink-0 w-12 h-12 rounded-full bg-deep-ocean/10 dark:bg-deep-ocean/20 flex items-center justify-center text-deep-ocean dark:text-bright-sky">
+                                <span class="material-symbols-outlined">workspace_premium</span>
+                            </div>
+                            <div>
+                                <h4 class="font-headline-md text-xl text-on-surface dark:text-white mb-2 font-bold">Especialistas Cualificados</h4>
+                                <p class="font-body-md text-body-md text-on-surface-variant dark:text-slate-300">Equipo médico en constante formación, liderado por expertos en cirugía dental y estética.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clinic Gallery / Facilities -->
+    <section class="py-section-gap bg-white dark:bg-slate-950">
+        <div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+            <div class="text-center mb-16 reveal">
+                <h2 class="font-headline-lg text-3xl md:text-4xl text-on-surface dark:text-white mb-4 font-bold">Nuestras Instalaciones en el Guinardó</h2>
+                <p class="font-body-lg text-body-lg text-on-surface-variant dark:text-slate-400">Tecnología real y espacios modernos diseñados para tu comodidad en tu barrio.</p>
+                <div class="h-1.5 w-20 bg-bright-sky mx-auto mt-4 rounded-full"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="group relative overflow-hidden rounded-lg aspect-square shadow-md hover:shadow-xl transition-shadow reveal">
+                    <img alt="Gabinete dental moderno con tecnología de vanguardia" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 select-none" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCa98LLyxl6zaRlcI4maNQffgJ8Cb6l0ea9QF-uJvPX6dnLrPn0J54CuQWArLUb4OcUEJNynuTlGwYzU4vAGj48k_gku-hGqpRhekYz83i_uXcrnnW-V828dIhIKTEH6USGSPLZDrtGB84AUHU2YCIkSKGbJG-S7YFZs2wnsOHrguLg-pHh0GkJfE2w1O4IVdgRbtaQCCM_9j4b2u5gMGjyn5pSjHpQUu2JMY9eMrDyocWeG9BY5nFzTEzXAq_CNDOKtPbO5IxzLGYl">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+                        <p class="text-white font-label-md font-semibold">Tecnología de vanguardia</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-lg aspect-square shadow-md hover:shadow-xl transition-shadow reveal" style="transition-delay: 100ms;">
+                    <img alt="Recepción de la Clínica Bluedental, ambiente acogedor" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 select-none" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMYzEgUQqHzhlf16wbkd5oanJLRaaJhQmHV-ktnhnZUYX8Q8vTTMbHhcEndqzKiKVxhEKDsB3koWIWtUpHjUraE1Aipa58bsqB81OQnYaWzR9O9KZ_9SC37rklubyHmkQSB0wlEAE8_VE59SaYZAkcanlF9EMXbcwW-4cSVaTjYXg6k_t6W3akXzk4QOoEaeyl6QSjKsBUvmp1KFJTNgzCJVbbGUSsqx9pmPKMV_hbZ1waaGXYF6SWSFhFJHOAMwQlM_ymTfIGYlvZ">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+                        <p class="text-white font-label-md font-semibold">Ambiente acogedor</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-lg aspect-square shadow-md hover:shadow-xl transition-shadow reveal" style="transition-delay: 200ms;">
+                    <img alt="Equipamiento dental moderno para precisión clínica" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 select-none" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2FmlbbLyetfreGq1efJI1DrFWdw3VcO3-SB8ZDEl3t7dOWETOQfZjTrWnVVnEj6YFJbmHccMnOPIVH6aYZMG8KVgtdYLQ2gVP_DaX7ew4h09bFsbo-8zDMkxpDgHiDDfrxg6JRkQcpFt-v_NOODnMj1uVD4D7PrgEiZG59vue9CJdGWI0kEua7kRPVFjqUpennYZ6ImHWz55sQV3aWlg_rRe18O4mau37_m72KRSeaTVdNj4wCwjb8wxBn-zpF02CS3n-I0vdr-2F">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+                        <p class="text-white font-label-md font-semibold">Precisión clínica</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-lg aspect-square shadow-md hover:shadow-xl transition-shadow reveal" style="transition-delay: 300ms;">
+                    <img alt="Gabinete de tratamiento dental con máxima higiene" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 select-none" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDNVEQqWWqe10FHAKUAhI81PQN4HGNfVK6cnyu05w9U1hRKkHj2qT4bZreA-Q6Xx5HjhJQhMw4CDYV9VlaqkAnSl7xnCy_xPc3BGI5076IjI4swhI0F8dbVKR3y48lcqPl16rM7id9Z8SvCBgIopLl34mGenmjbDpugmLtPm_nezITZPW1VAPoQOXmO_r7udb7C9xaeGtWYmx1XP9MPGptPAUmCE6TicFm78Y2j4sIFGWVonAPid4vY6vSzCRw27w5iaQNfuq2OAx_">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+                        <p class="text-white font-label-md font-semibold">Máxima higiene</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-section-gap bg-surface-container-low dark:bg-slate-900/30 border-y border-outline-variant/20 dark:border-slate-850">
+        <div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+            <div class="text-center mb-16 reveal">
+                <h2 class="font-headline-lg text-3xl md:text-4xl text-on-surface dark:text-white mb-4 font-bold">Experiencias que Hablan por Sí Mismas</h2>
+                <p class="font-body-lg text-body-lg text-on-surface-variant dark:text-slate-400">Nuestros pacientes son el corazón de Bluedental.</p>
+                <div class="h-1.5 w-20 bg-bright-sky mx-auto mt-4 rounded-full"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+                <!-- Testimonial 1 -->
+                <div class="glass-card p-8 rounded-lg shadow-sm border border-outline-variant/30 dark:border-slate-850 hover:border-primary/30 transition-all duration-300 flex flex-col justify-between reveal">
+                    <div>
+                        <div class="flex items-center gap-4 mb-6">
+                            <img alt="Paciente Maria J. Bosch" class="w-16 h-16 rounded-full object-cover border-2 border-primary-fixed dark:border-slate-700 shadow-sm select-none" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLDApjWP1WsItzLDitW_hY1SBBHWNqoeZnv1aCtThz62fi2GxqRK8XCyA3HAbWP2pvJZgF5JVyjWMpMbW54KLDnW-gqfp7yJFxw7AO1YPPiWkQPCwvRGfhTeRHu9g7R_3XrxfCm4ZyepYzjJTh53bBHJTYU7LRIHnY-D1egeNvvRFLgPtecj4prFn4AddquDbTXCZJItEj5TxvbtAewOZ0SSF2GNE3iN1B1bo1Z2E8_e8Gim3dj7s0EUr4LriBUMP6JfBEOnoXfKRF">
+                            <div class="flex text-amber-400">
+                                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                            </div>
+                        </div>
+                        <p class="font-body-md text-body-md text-on-surface dark:text-slate-300 italic mb-6 leading-relaxed">"El trato es exquisito. Me daba pánico el dentista y aquí me he sentido súper cómoda. Los implantes han quedado perfectos."</p>
+                    </div>
+                    <p class="font-label-md text-label-md font-bold text-primary dark:text-bright-sky">— Maria J. Bosch</p>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="glass-card p-8 rounded-lg shadow-md border-t-4 border-primary dark:border-bright-sky border-x border-b border-outline-variant/30 dark:border-slate-850 hover:shadow-xl transition-all duration-300 flex flex-col justify-between reveal" style="transition-delay: 150ms;">
+                    <div>
+                        <div class="flex items-center gap-4 mb-6">
+                            <img alt="Paciente Carlos Ruiz" class="w-16 h-16 rounded-full object-cover border-2 border-primary-fixed dark:border-slate-700 shadow-sm select-none" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwu_ovoMegUoE1xT5i0PB_pJ7A6tQ-T5W2ndlqgk0RCIh1JoKusiYqnDyo3G_ZccCP_3OfT9thlJB_XkhrTkf4IVh5RPdjZ9l_VPIyfG4N0kuXkglC3oxPv-8N04lMOS0bbwfNok1YPPpCDu1QRzIFeca5c0ozIbi9lhef1SzdejKHG1l4SASV4k6c6Rf4AgnhVTnsI6cRZqDPMy6nS4DS1nlgDPhymBI43vx9vvtYYJqAZR2qf4jyYd6DYn3metFugc5nIVRImzLQ">
+                            <div class="flex text-amber-400">
+                                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                            </div>
+                        </div>
+                        <p class="font-body-md text-body-md text-on-surface dark:text-slate-300 italic mb-6 leading-relaxed">"Muy profesionales y honestos. Me explicaron todo el tratamiento de ortodoncia de forma clara. Sin duda, mi clínica de referencia en el Guinardó."</p>
+                    </div>
+                    <p class="font-label-md text-label-md font-bold text-primary dark:text-bright-sky">— Carlos Ruiz</p>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="glass-card p-8 rounded-lg shadow-sm border border-outline-variant/30 dark:border-slate-850 hover:border-primary/30 transition-all duration-300 flex flex-col justify-between reveal" style="transition-delay: 300ms;">
+                    <div>
+                        <div class="flex items-center gap-4 mb-6">
+                            <img alt="Paciente Laura M." class="w-16 h-16 rounded-full object-cover border-2 border-primary-fixed dark:border-slate-700 shadow-sm select-none" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsUG85LL1TVPyh2s5r4dINliF3UPCIKyDsnM1LGTuRlCyf0CDIbVjbwjgkgklE3qCnXiAn2RAn1iDTLFVTuGh2zHdVZCJU_wo4OfTWyUj47fcHcIsPG5G4vicIsgJETttnrhoa1_M6Uj-RBDZykOa14B3_IU64bkAoYzgD9yO8Aa3jnbxTFS-0SrWcWA94WUVrlxo9ACYbAcECToptgRbMkk7x1HdwidNNP9zrRCeEnBCNiMljRnElw1KK3aKQF4TsJksrV0cKI2ij">
+                            <div class="flex text-amber-400">
+                                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                            </div>
+                        </div>
+                        <p class="font-body-md text-body-md text-on-surface dark:text-slate-300 italic mb-6 leading-relaxed">"Tecnología de 10. Las radiografías y el escaneado digital facilitan mucho todo el proceso. Higiene impecable."</p>
+                    </div>
+                    <p class="font-label-md text-label-md font-bold text-primary dark:text-bright-sky">— Laura M.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Map -->
+    <section class="py-section-gap bg-white dark:bg-slate-950" id="contacto">
+        <div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <!-- Contact Form Section -->
+                <div class="reveal">
+                    <h2 class="font-headline-lg text-3xl md:text-4xl text-on-surface dark:text-white mb-8 font-bold">¿Listo para tu nueva sonrisa?</h2>
+                    
+                    <form id="contact-form" onsubmit="handleContactSubmit(event)" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="contact-name" class="block font-label-md text-label-md text-on-surface-variant dark:text-slate-300 mb-2 font-medium">Nombre Completo</label>
+                                <input id="contact-name" required class="w-full bg-surface dark:bg-slate-900 border border-outline-variant/30 dark:border-slate-800 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary dark:focus:ring-bright-sky dark:focus:border-bright-sky text-on-surface dark:text-white py-3 px-4 transition-all" placeholder="Tu nombre" type="text">
+                                <p id="error-name" class="text-error text-xs mt-1 hidden"></p>
+                            </div>
+                            <div>
+                                <label for="contact-phone" class="block font-label-md text-label-md text-on-surface-variant dark:text-slate-300 mb-2 font-medium">Teléfono</label>
+                                <input id="contact-phone" required class="w-full bg-surface dark:bg-slate-900 border border-outline-variant/30 dark:border-slate-800 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary dark:focus:ring-bright-sky dark:focus:border-bright-sky text-on-surface dark:text-white py-3 px-4 transition-all" placeholder="600 000 000" type="tel">
+                                <p id="error-phone" class="text-error text-xs mt-1 hidden"></p>
+                            </div>
+                        </div>
+                        <div>
+                            <label for="contact-email" class="block font-label-md text-label-md text-on-surface-variant dark:text-slate-300 mb-2 font-medium">Correo Electrónico</label>
+                            <input id="contact-email" required class="w-full bg-surface dark:bg-slate-900 border border-outline-variant/30 dark:border-slate-800 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary dark:focus:ring-bright-sky dark:focus:border-bright-sky text-on-surface dark:text-white py-3 px-4 transition-all" placeholder="email@ejemplo.com" type="email">
+                            <p id="error-email" class="text-error text-xs mt-1 hidden"></p>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="contact-date" class="block font-label-md text-label-md text-on-surface-variant dark:text-slate-300 mb-2 font-medium">Fecha Preferida (Opcional)</label>
+                                <input id="contact-date" class="w-full bg-surface dark:bg-slate-900 border border-outline-variant/30 dark:border-slate-800 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary dark:focus:ring-bright-sky dark:focus:border-bright-sky text-on-surface dark:text-white py-3 px-4 transition-all" type="date">
+                                <p id="error-date" class="text-error text-xs mt-1 hidden"></p>
+                            </div>
+                            <div>
+                                <label for="contact-time-pref" class="block font-label-md text-label-md text-on-surface-variant dark:text-slate-300 mb-2 font-medium">Horario de Preferencia</label>
+                                <select id="contact-time-pref" class="w-full bg-surface dark:bg-slate-900 border border-outline-variant/30 dark:border-slate-800 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary dark:focus:ring-bright-sky dark:focus:border-bright-sky text-on-surface dark:text-white py-3 px-4 transition-all">
+                                    <option value="">Cualquier horario</option>
+                                    <option value="Mañana (10:00 - 14:00)">Mañana (10:00 - 14:00)</option>
+                                    <option value="Tarde (16:30 - 20:00)">Tarde (16:30 - 20:00)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div>
+                            <label for="contact-message" class="block font-label-md text-label-md text-on-surface-variant dark:text-slate-300 mb-2 font-medium">Mensaje o tratamiento de interés</label>
+                            <textarea id="contact-message" class="w-full bg-surface dark:bg-slate-900 border border-outline-variant/30 dark:border-slate-800 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary dark:focus:ring-bright-sky dark:focus:border-bright-sky text-on-surface dark:text-white py-3 px-4 transition-all" placeholder="¿En qué podemos ayudarte?" rows="4"></textarea>
+                        </div>
+                        
+                        <button id="contact-submit-btn" class="w-full bg-primary hover:bg-primary-container text-white py-4 rounded-full font-label-md text-label-md font-bold transition-all hover:scale-[1.02] active:scale-[0.98] shadow-md dark:bg-primary-container dark:hover:bg-primary flex items-center justify-center gap-2" type="submit">
+                            <span id="btn-text">Enviar solicitud</span>
+                            <div id="btn-spinner" class="hidden animate-spin h-5 w-5 border-2 border-white border-t-transparent rounded-full"></div>
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- Map and Info Section -->
+                <div class="space-y-8 reveal" style="transition-delay: 200ms;">
+                    <div class="glass-card overflow-hidden rounded-lg shadow-lg aspect-video h-80 border border-outline-variant/20 dark:border-slate-800 relative">
+                        <!-- Clickable/Interactive Map Mock -->
+                        <a href="https://maps.google.com/?q=Carrer+de+Villar+56,+Barcelona" target="_blank" rel="noopener noreferrer" class="block w-full h-full group">
+                            <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 select-none" alt="Mapa de ubicación de Clínica Bluedental en Carrer de Villar 56, Barcelona" src="https://lh3.googleusercontent.com/aida/AP1WRLuC08mA_0NtB-Y8wiMVF1oT99FNeWme3OBvxVc1Y3SbmNA48uSXTMsq_ljx7sDMbL4Ms--B8_nWtBI0U6jWfZyCDv0v-49mw-CqpswZ7XYem6vP2e4ruYe4TJPaguvfqAVqXwX8b-cTlwFFCnyjEpzW77LReKUA-22bBApNTlOad-eG5OJvl2IfExRq8wkj8uYmC6PCy2ZAoOfmiynf4jfWVpABgb9EoLzsjuxc7mY9l8o9Zw1h9M8NX4pe">
+                            <div class="absolute inset-0 bg-slate-950/20 group-hover:bg-slate-950/40 transition-colors flex items-center justify-center">
+                                <span class="bg-white dark:bg-slate-900 text-on-surface dark:text-white px-6 py-3 rounded-full font-label-md font-bold shadow-lg flex items-center gap-2 transition-all group-hover:scale-110">
+                                    <span class="material-symbols-outlined text-primary dark:text-bright-sky">open_in_new</span>
+                                    Abrir en Google Maps
+                                </span>
+                            </div>
+                        </a>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="font-headline-md text-xl text-on-surface dark:text-white mb-4 font-bold">Ubicación</h4>
+                            <p class="font-body-md text-body-md text-on-surface-variant dark:text-slate-300 flex gap-2 items-start">
+                                <span class="material-symbols-outlined text-primary dark:text-bright-sky shrink-0">location_on</span>
+                                <span>C. de Villar, 56, local,<br>08041 Barcelona</span>
+                            </p>
+                        </div>
+                        <div>
+                            <h4 class="font-headline-md text-xl text-on-surface dark:text-white mb-4 font-bold">Horario</h4>
+                            <ul class="font-body-md text-body-md text-on-surface-variant dark:text-slate-300 space-y-1">
+                                <li class="flex items-center gap-2">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-green-500"></span>
+                                    <span>Lun-Mié: 10:00–14:00, 16:30–20:00</span>
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-green-500"></span>
+                                    <span>Jueves: 10:00–13:00</span>
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-green-500"></span>
+                                    <span>Viernes: 10:00–14:00, 16:30–20:00</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-slate-900 border-t border-outline-variant/20 dark:border-slate-800 py-section-gap relative">
+    <div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-4 gap-gutter">
+        <div class="col-span-1">
+            <img alt="Logo Footer" class="h-10 mb-6 grayscale opacity-80 dark:invert dark:brightness-200 select-none" src="https://lh3.googleusercontent.com/aida/AP1WRLthuhagtqYTJLlFanx22ZHIjzR0bTBI2oKVBA2gx2tWrsWp-WQG-8rm8TkawxDrO3mPZGiCeyNfoMA8DJhyPCw16Y3DoNAhVcK82gfrTx90H89mqQ8Te29RVqpd54-TuefzVNGc8zxjScrn3Cse7YG-dXg4DA7dpQ7ppZUtUdDUvo4DJvjITS6Egn9CXXCN9xjyDw2L454bFPoJq4ACpMgcMUEUQKQrncJjeSk4yeTiW4rzfNOVqHUCWSXf">
+            <p class="font-body-md text-body-md text-on-surface-variant dark:text-slate-400">Tu clínica de confianza en el barrio del Guinardó. Cuidamos de tu sonrisa con la mejor tecnología.</p>
+        </div>
+        <div>
+            <h5 class="font-headline-md text-lg text-on-surface dark:text-white mb-6 font-bold">Tratamientos</h5>
+            <ul class="space-y-3 font-label-md text-label-md text-on-surface-variant dark:text-slate-400">
+                <li><button onclick="openBookingModal('Implantes Dentales')" class="hover:text-primary dark:hover:text-bright-sky transition-colors text-left">Implantes Dentales</button></li>
+                <li><button onclick="openBookingModal('Estética Dental')" class="hover:text-primary dark:hover:text-bright-sky transition-colors text-left">Estética Dental</button></li>
+                <li><button onclick="openBookingModal('Ortodoncia Invisible')" class="hover:text-primary dark:hover:text-bright-sky transition-colors text-left">Ortodoncia Invisible</button></li>
+                <li><button onclick="openBookingModal('Periodoncia')" class="hover:text-primary dark:hover:text-bright-sky transition-colors text-left">Periodoncia</button></li>
+            </ul>
+        </div>
+        <div>
+            <h5 class="font-headline-md text-lg text-on-surface dark:text-white mb-6 font-bold">Información</h5>
+            <ul class="space-y-3 font-label-md text-label-md text-on-surface-variant dark:text-slate-400">
+                <li><a class="hover:text-primary dark:hover:text-bright-sky transition-colors" href="#sobre-nosotros">Sobre Nosotros</a></li>
+                <li><a class="hover:text-primary dark:hover:text-bright-sky transition-colors" href="#">Aviso Legal</a></li>
+                <li><a class="hover:text-primary dark:hover:text-bright-sky transition-colors" href="#">Privacidad</a></li>
+                <li><a class="hover:text-primary dark:hover:text-bright-sky transition-colors" href="#">Política de Cookies</a></li>
+            </ul>
+        </div>
+        <div>
+            <h5 class="font-headline-md text-lg text-on-surface dark:text-white mb-6 font-bold">Emergencias</h5>
+            <div class="bg-primary-container dark:bg-slate-800 p-4 rounded-lg border border-outline-variant/20 dark:border-slate-700">
+                <p class="font-label-sm text-label-sm uppercase mb-2 text-white/80 dark:text-bright-sky/80 font-bold">Atención telefónica</p>
+                <a class="text-white dark:text-slate-100 font-headline-md text-xl font-bold block mb-2 hover:underline" href="tel:+34931927406">931 92 74 06</a>
+                <a class="text-white/90 dark:text-slate-300 font-label-md text-label-md block hover:underline" href="tel:+34672142200" target="_blank" rel="noopener noreferrer">WhatsApp: 672 14 22 00</a>
+            </div>
+        </div>
+    </div>
+    <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mt-12 pt-8 border-t border-outline-variant/20 dark:border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="font-label-sm text-label-sm text-on-surface-variant dark:text-slate-400">© 2024 Clínica Bluedental. C. de Villar, 56, local, 08041 Barcelona.</p>
+        <div class="flex gap-4">
+            <img alt="Financiado por la UE - NextGenerationEU" class="h-8 grayscale hover:grayscale-0 dark:brightness-90 transition-all cursor-help select-none" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLttdEw3rxAbJHt66sLdisM0g74XtNtnfiY8jAFJo_0srnsg994ritpLq8PQ3FwyBV6ePS07cIrJTuzWnlP54ZLjbkGE8KHpObcnO133ZEaMF5Z7y2sqt59sGO-Cdn7G05RNgJgiQW6IN5u-ij7BJYNtTYCk-Y3QDA9MYBuCiLvHs-gt-4ez4QyCG3xtIoBEbSAohOrQuGJ4snMhn5UddXZjMNGP6NuKX1mCyV1RurKKR3uBlGiov7lKc_njBx_0-d5mmtlpLedNcG" title="Financiado por la Unión Europea - NextGenerationEU">
+        </div>
+    </div>
+</footer>
+
+<!-- Floating Sticky CTA -->
+<div class="fixed bottom-20 right-6 z-40 group flex flex-col items-end gap-3 pointer-events-none">
+    <a class="pointer-events-auto bg-primary text-white p-4 rounded-full shadow-2xl hover:scale-110 active:scale-95 transition-all flex items-center gap-3 dark:bg-primary-container" href="tel:+34931927406" aria-label="Llamar a la clínica">
+        <span class="font-label-md text-label-md font-bold px-2 hidden group-hover:block whitespace-nowrap">Llamar Ahora</span>
+        <span class="material-symbols-outlined">call</span>
+    </a>
+    <a class="pointer-events-auto bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 active:scale-95 transition-all flex items-center gap-3" href="https://wa.me/34672142200" target="_blank" rel="noopener noreferrer" aria-label="Mensaje de WhatsApp">
+        <span class="font-label-md text-label-md font-bold px-2 hidden group-hover:block whitespace-nowrap">Pedir Cita Gratis</span>
+        <span class="material-symbols-outlined">chat</span>
+    </a>
+</div>
+
+<!-- Virtual Assistant Widget -->
+<div class="fixed bottom-6 right-6 z-50 pointer-events-auto" id="ai-assistant">
+    <button id="assistant-toggle-btn" class="bg-deep-ocean text-white px-6 py-3 rounded-full shadow-2xl flex items-center gap-2 hover:bg-bright-sky transition-colors font-label-md text-label-md font-bold hover:scale-105 active:scale-95" onclick="toggleAssistant()">
+        <span class="material-symbols-outlined animate-pulse">smart_toy</span>
+        Asistente Dientesitos
+    </button>
+    
+    <div class="hidden absolute bottom-16 right-0 w-80 sm:w-96 bg-white dark:bg-slate-900 rounded-2xl shadow-2xl border border-outline-variant/30 dark:border-slate-800 overflow-hidden flex flex-col" id="assistant-panel" style="max-height: 500px;">
+        <!-- Panel Header -->
+        <div class="bg-deep-ocean p-4 text-white flex justify-between items-center shadow-md">
+            <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined">smart_toy</span>
+                <span class="font-label-md text-label-md font-bold">Dientesitos | Asistente Virtual</span>
+            </div>
+            <button class="material-symbols-outlined text-sm hover:rotate-90 transition-transform" onclick="toggleAssistant()">close</button>
+        </div>
+        
+        <!-- Messages Area -->
+        <div class="p-4 h-72 overflow-y-auto font-body-md text-body-md space-y-3 flex-grow" id="chat-content">
+            <div class="bg-surface dark:bg-slate-850 p-3 rounded-lg text-on-surface-variant dark:text-slate-200">
+                ¡Hola! Soy Dientesitos, el asistente virtual de Blue Dental. ¿Quieres pedir una cita o tienes dudas sobre un tratamiento?
+            </div>
+        </div>
+        
+        <!-- Suggestions Grid -->
+        <div class="px-4 pb-2 pt-1 flex flex-wrap gap-2 border-t border-outline-variant/10 dark:border-slate-800" id="chat-suggestions">
+            <button onclick="handleSuggestionClick('Pedir una Cita')" class="text-xs bg-primary/10 dark:bg-bright-sky/15 text-primary dark:text-bright-sky px-2.5 py-1.5 rounded-full hover:bg-primary hover:text-white dark:hover:bg-bright-sky dark:hover:text-slate-950 transition-colors font-semibold">📅 Reservar Cita</button>
+            <button onclick="handleSuggestionClick('Tratamientos')" class="text-xs bg-primary/10 dark:bg-bright-sky/15 text-primary dark:text-bright-sky px-2.5 py-1.5 rounded-full hover:bg-primary hover:text-white dark:hover:bg-bright-sky dark:hover:text-slate-950 transition-colors font-semibold">🦷 Tratamientos</button>
+            <button onclick="handleSuggestionClick('Horarios y Ubicación')" class="text-xs bg-primary/10 dark:bg-bright-sky/15 text-primary dark:text-bright-sky px-2.5 py-1.5 rounded-full hover:bg-primary hover:text-white dark:hover:bg-bright-sky dark:hover:text-slate-950 transition-colors font-semibold">📍 Horarios y Dirección</button>
+        </div>
+        
+        <!-- Message Input -->
+        <form onsubmit="handleChatSubmit(event)" class="p-4 border-t border-outline-variant/30 dark:border-slate-800 flex gap-2 bg-surface-container-lowest dark:bg-slate-900">
+            <input id="chat-input" class="w-full border-none bg-surface dark:bg-slate-850 rounded-full px-4 py-2 text-label-md focus:ring-primary dark:focus:ring-bright-sky text-on-surface dark:text-white placeholder:text-slate-400" placeholder="Escribe aquí..." type="text">
+            <button type="submit" class="material-symbols-outlined text-primary dark:text-bright-sky hover:scale-110 active:scale-95 transition-transform" aria-label="Enviar mensaje">send</button>
+        </form>
+    </div>
+</div>
+
+<!-- Bottom Mobile Nav -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 bg-white/90 dark:bg-slate-900/90 backdrop-blur-xl border-t border-outline-variant/50 dark:border-slate-800 shadow-[0_-4px_20px_rgba(0,0,0,0.05)] h-16 flex justify-around items-center">
+    <a class="flex flex-col items-center gap-1 text-secondary dark:text-slate-400 active:scale-90 transition-transform duration-200" href="tel:+34931927406">
+        <span class="material-symbols-outlined">call</span>
+        <span class="font-label-md text-[11px]">Llamar</span>
+    </a>
+    <button onclick="openBookingModal()" class="bg-primary dark:bg-primary-container text-white px-6 py-2 rounded-full font-label-md text-label-md font-bold shadow-md hover:scale-105 active:scale-95">Pedir Cita</button>
+    <a class="flex flex-col items-center gap-1 text-secondary dark:text-slate-400 active:scale-90 transition-transform duration-200" href="https://wa.me/34672142200" target="_blank" rel="noopener noreferrer">
+        <span class="material-symbols-outlined text-green-500">forum</span>
+        <span class="font-label-md text-[11px]">WhatsApp</span>
+    </a>
+</nav>
+
+<!-- Booking Appointment Modal (Step-by-step Wizard) -->
+<div id="booking-modal" class="fixed inset-0 z-[100] flex items-center justify-center hidden">
+    <!-- Backdrop -->
+    <div class="absolute inset-0 bg-black/60 backdrop-blur-sm transition-opacity duration-300 opacity-0" id="booking-modal-backdrop" onclick="closeBookingModal()"></div>
+    
+    <!-- Modal Container -->
+    <div class="relative w-full max-w-lg bg-white dark:bg-slate-900 rounded-2xl shadow-2xl p-8 m-4 max-h-[90vh] overflow-y-auto transform transition-all duration-300 scale-95 opacity-0 border border-outline-variant/20 dark:border-slate-800" id="booking-modal-content">
+        <!-- Close Button -->
+        <button class="absolute top-4 right-4 text-on-surface-variant dark:text-slate-400 hover:text-primary dark:hover:text-bright-sky p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" onclick="closeBookingModal()">
+            <span class="material-symbols-outlined select-none">close</span>
+        </button>
+
+        <!-- Progress bar -->
+        <div class="mb-6">
+            <div class="flex justify-between text-xs text-slate-400 dark:text-slate-500 mb-2 font-semibold uppercase tracking-wider">
+                <span id="modal-step-title">Paso 1: Seleccionar Tratamiento</span>
+                <span>Paso <span id="modal-current-step">1</span> de 4</span>
+            </div>
+            <div class="h-1.5 w-full bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                <div id="modal-progress-bar" class="h-full bg-primary dark:bg-bright-sky transition-all duration-300 w-1/4"></div>
+            </div>
+        </div>
+
+        <div id="booking-steps-container">
+            <!-- Step 1: Treatment Selection -->
+            <div id="step-1" class="space-y-4">
+                <h3 class="font-headline-md text-2xl text-on-surface dark:text-white font-bold mb-4">¿En qué tratamiento estás interesado?</h3>
+                <div class="grid grid-cols-1 gap-3">
+                    <button onclick="selectTreatment('Implantes Dentales')" class="treatment-option flex items-center justify-between p-4 rounded-xl border border-outline-variant/40 dark:border-slate-800 hover:border-primary dark:hover:border-bright-sky bg-surface hover:bg-primary/5 dark:bg-slate-850 dark:hover:bg-bright-sky/5 text-left transition-all group font-semibold">
+                        <span class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary dark:text-bright-sky">medical_services</span>
+                            <span>Implantes Dentales</span>
+                        </span>
+                        <span class="material-symbols-outlined text-slate-300 dark:text-slate-600 group-hover:translate-x-1 transition-transform">chevron_right</span>
+                    </button>
+                    <button onclick="selectTreatment('Estética Dental')" class="treatment-option flex items-center justify-between p-4 rounded-xl border border-outline-variant/40 dark:border-slate-800 hover:border-primary dark:hover:border-bright-sky bg-surface hover:bg-primary/5 dark:bg-slate-850 dark:hover:bg-bright-sky/5 text-left transition-all group font-semibold">
+                        <span class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary dark:text-bright-sky">auto_fix_high</span>
+                            <span>Estética Dental</span>
+                        </span>
+                        <span class="material-symbols-outlined text-slate-300 dark:text-slate-600 group-hover:translate-x-1 transition-transform">chevron_right</span>
+                    </button>
+                    <button onclick="selectTreatment('Ortodoncia Invisible')" class="treatment-option flex items-center justify-between p-4 rounded-xl border border-outline-variant/40 dark:border-slate-800 hover:border-primary dark:hover:border-bright-sky bg-surface hover:bg-primary/5 dark:bg-slate-850 dark:hover:bg-bright-sky/5 text-left transition-all group font-semibold">
+                        <span class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary dark:text-bright-sky">health_metrics</span>
+                            <span>Ortodoncia Invisible</span>
+                        </span>
+                        <span class="material-symbols-outlined text-slate-300 dark:text-slate-600 group-hover:translate-x-1 transition-transform">chevron_right</span>
+                    </button>
+                    <button onclick="selectTreatment('Higiene Bucodental')" class="treatment-option flex items-center justify-between p-4 rounded-xl border border-outline-variant/40 dark:border-slate-800 hover:border-primary dark:hover:border-bright-sky bg-surface hover:bg-primary/5 dark:bg-slate-850 dark:hover:bg-bright-sky/5 text-left transition-all group font-semibold">
+                        <span class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary dark:text-bright-sky">clean_hands</span>
+                            <span>Limpieza e Higiene Bucal</span>
+                        </span>
+                        <span class="material-symbols-outlined text-slate-300 dark:text-slate-600 group-hover:translate-x-1 transition-transform">chevron_right</span>
+                    </button>
+                    <button onclick="selectTreatment('Revisión General / Urgencia')" class="treatment-option flex items-center justify-between p-4 rounded-xl border border-outline-variant/40 dark:border-slate-800 hover:border-primary dark:hover:border-bright-sky bg-surface hover:bg-primary/5 dark:bg-slate-850 dark:hover:bg-bright-sky/5 text-left transition-all group font-semibold">
+                        <span class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary dark:text-bright-sky">emergency</span>
+                            <span>Revisión General / Urgencia</span>
+                        </span>
+                        <span class="material-symbols-outlined text-slate-300 dark:text-slate-600 group-hover:translate-x-1 transition-transform">chevron_right</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Step 2: Date & Time selection -->
+            <div id="step-2" class="space-y-4 hidden">
+                <h3 class="font-headline-md text-2xl text-on-surface dark:text-white font-bold mb-4">Selecciona fecha y hora</h3>
+                
+                <div>
+                    <label class="block text-xs font-semibold text-slate-400 dark:text-slate-500 uppercase mb-2 tracking-wider">Fecha disponible</label>
+                    <div class="grid grid-cols-3 gap-2" id="date-selection-grid">
+                        <!-- Dates generated via JS -->
+                    </div>
+                </div>
+
+                <div class="pt-4">
+                    <label class="block text-xs font-semibold text-slate-400 dark:text-slate-500 uppercase mb-2 tracking-wider">Hora disponible</label>
+                    <div class="grid grid-cols-3 gap-2" id="time-selection-grid">
+                        <button onclick="selectTime('10:00')" class="time-slot border border-outline-variant/40 dark:border-slate-800 py-3 rounded-lg text-sm font-semibold hover:border-primary dark:hover:border-bright-sky dark:bg-slate-850">10:00</button>
+                        <button onclick="selectTime('11:00')" class="time-slot border border-outline-variant/40 dark:border-slate-800 py-3 rounded-lg text-sm font-semibold hover:border-primary dark:hover:border-bright-sky dark:bg-slate-850">11:00</button>
+                        <button onclick="selectTime('12:00')" class="time-slot border border-outline-variant/40 dark:border-slate-800 py-3 rounded-lg text-sm font-semibold hover:border-primary dark:hover:border-bright-sky dark:bg-slate-850">12:00</button>
+                        <button onclick="selectTime('16:30')" class="time-slot border border-outline-variant/40 dark:border-slate-800 py-3 rounded-lg text-sm font-semibold hover:border-primary dark:hover:border-bright-sky dark:bg-slate-850">16:30</button>
+                        <button onclick="selectTime('17:30')" class="time-slot border border-outline-variant/40 dark:border-slate-800 py-3 rounded-lg text-sm font-semibold hover:border-primary dark:hover:border-bright-sky dark:bg-slate-850">17:30</button>
+                        <button onclick="selectTime('18:30')" class="time-slot border border-outline-variant/40 dark:border-slate-800 py-3 rounded-lg text-sm font-semibold hover:border-primary dark:hover:border-bright-sky dark:bg-slate-850">18:30</button>
+                    </div>
+                </div>
+
+                <div class="flex gap-3 pt-6">
+                    <button onclick="goToStep(1)" class="w-1/3 border border-outline-variant text-on-surface-variant dark:text-slate-300 py-3 rounded-full text-sm font-bold hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">Atrás</button>
+                    <button id="step-2-next" disabled onclick="goToStep(3)" class="w-2/3 bg-primary hover:bg-primary-container disabled:bg-slate-100 disabled:text-slate-400 dark:disabled:bg-slate-800 dark:disabled:text-slate-600 text-white py-3 rounded-full text-sm font-bold shadow-md transition-all">Siguiente</button>
+                </div>
+            </div>
+
+            <!-- Step 3: Client Details -->
+            <div id="step-3" class="space-y-4 hidden">
+                <h3 class="font-headline-md text-2xl text-on-surface dark:text-white font-bold mb-4">Tus Datos de Contacto</h3>
+                
+                <div class="space-y-4">
+                    <div>
+                        <label for="booking-name" class="block text-xs font-semibold text-slate-400 dark:text-slate-500 uppercase mb-2 tracking-wider">Nombre Completo</label>
+                        <input id="booking-name" required class="w-full bg-surface dark:bg-slate-850 border border-outline-variant/40 dark:border-slate-800 rounded-lg focus:ring-2 focus:ring-primary dark:focus:ring-bright-sky py-3 px-4 text-on-surface dark:text-white" placeholder="Tu nombre y apellidos">
+                        <p id="error-booking-name" class="text-error text-xs mt-1 hidden"></p>
+                    </div>
+                    <div>
+                        <label for="booking-phone" class="block text-xs font-semibold text-slate-400 dark:text-slate-500 uppercase mb-2 tracking-wider">Teléfono de Contacto</label>
+                        <input id="booking-phone" required class="w-full bg-surface dark:bg-slate-850 border border-outline-variant/40 dark:border-slate-800 rounded-lg focus:ring-2 focus:ring-primary dark:focus:ring-bright-sky py-3 px-4 text-on-surface dark:text-white" placeholder="600 000 000" type="tel">
+                        <p id="error-booking-phone" class="text-error text-xs mt-1 hidden"></p>
+                    </div>
+                    <div>
+                        <label for="booking-email" class="block text-xs font-semibold text-slate-400 dark:text-slate-500 uppercase mb-2 tracking-wider">Correo Electrónico</label>
+                        <input id="booking-email" required class="w-full bg-surface dark:bg-slate-850 border border-outline-variant/40 dark:border-slate-800 rounded-lg focus:ring-2 focus:ring-primary dark:focus:ring-bright-sky py-3 px-4 text-on-surface dark:text-white" placeholder="ejemplo@email.com" type="email">
+                        <p id="error-booking-email" class="text-error text-xs mt-1 hidden"></p>
+                    </div>
+                    
+                    <div class="flex items-start gap-2 pt-2">
+                        <input id="booking-privacy" required type="checkbox" class="mt-1 rounded text-primary focus:ring-primary dark:bg-slate-800 dark:border-slate-700">
+                        <label for="booking-privacy" class="text-xs text-on-surface-variant dark:text-slate-400">Acepto la política de protección de datos y privacidad para gestionar mi cita.</label>
+                    </div>
+                    <p id="error-booking-privacy" class="text-error text-xs hidden"></p>
+                </div>
+
+                <div class="flex gap-3 pt-6">
+                    <button onclick="goToStep(2)" class="w-1/3 border border-outline-variant text-on-surface-variant dark:text-slate-300 py-3 rounded-full text-sm font-bold hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">Atrás</button>
+                    <button onclick="submitBooking()" class="w-2/3 bg-primary hover:bg-primary-container text-white py-3 rounded-full text-sm font-bold shadow-md transition-all flex items-center justify-center gap-2 dark:bg-primary-container dark:hover:bg-primary">
+                        <span>Confirmar Reserva</span>
+                        <div id="booking-spinner" class="hidden animate-spin h-5 w-5 border-2 border-white border-t-transparent rounded-full"></div>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Step 4: Success Screen -->
+            <div id="step-4" class="text-center space-y-6 hidden py-6">
+                <div class="w-20 h-20 bg-green-100 dark:bg-green-950/50 text-green-500 rounded-full flex items-center justify-center mx-auto shadow-inner">
+                    <span class="material-symbols-outlined text-5xl">check_circle</span>
+                </div>
+                
+                <div class="space-y-2">
+                    <h3 class="font-headline-lg text-2xl text-on-surface dark:text-white font-bold">¡Cita Solicitada con Éxito!</h3>
+                    <p class="font-body-md text-on-surface-variant dark:text-slate-300 px-4">Hemos registrado tu reserva. Nos pondremos en contacto contigo para reconfirmar antes de tu cita.</p>
+                </div>
+
+                <div class="bg-surface dark:bg-slate-850 p-4 rounded-xl border border-outline-variant/40 dark:border-slate-800 text-left max-w-sm mx-auto">
+                    <h4 class="text-xs font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-2">Detalles del Resumen</h4>
+                    <p class="text-sm font-bold text-on-surface dark:text-white flex items-center gap-2 mb-1">
+                        <span class="material-symbols-outlined text-primary dark:text-bright-sky text-base">medical_services</span>
+                        <span id="summary-treatment">-</span>
+                    </p>
+                    <p class="text-sm text-on-surface-variant dark:text-slate-300 flex items-center gap-2 mb-1">
+                        <span class="material-symbols-outlined text-primary dark:text-bright-sky text-base">calendar_month</span>
+                        <span id="summary-date">-</span>
+                    </p>
+                    <p class="text-sm text-on-surface-variant dark:text-slate-300 flex items-center gap-2">
+                        <span class="material-symbols-outlined text-primary dark:text-bright-sky text-base">schedule</span>
+                        <span id="summary-time">-</span>
+                    </p>
+                </div>
+
+                <div class="pt-4 flex flex-col gap-2 max-w-sm mx-auto">
+                    <a id="btn-success-whatsapp" href="#" target="_blank" class="w-full bg-[#25D366] text-white py-3 rounded-full text-sm font-bold shadow-md hover:scale-[1.02] active:scale-[0.98] transition-all flex items-center justify-center gap-2">
+                        <span class="material-symbols-outlined">chat</span>
+                        Escribir por WhatsApp
+                    </a>
+                    <button onclick="closeBookingModal()" class="w-full border border-outline-variant text-on-surface-variant dark:text-slate-300 py-3 rounded-full text-sm font-bold hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">Terminar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    // --- State and Cache Variables ---
+    const bookingData = {
+        treatment: "",
+        date: "",
+        time: "",
+        name: "",
+        phone: "",
+        email: ""
+    };
+    
+    // Auto-populate booking dates (next 6 working days, avoiding Sundays)
+    function generateBookingDates() {
+        const grid = document.getElementById('date-selection-grid');
+        grid.innerHTML = '';
+        
+        let daysAdded = 0;
+        let currentDate = new Date();
+        
+        // Skip current hour limitations (if late, start tomorrow)
+        if (currentDate.getHours() >= 20) {
+            currentDate.setDate(currentDate.getDate() + 1);
+        }
+
+        while (daysAdded < 6) {
+            // Sunday is 0
+            if (currentDate.getDay() !== 0) { 
+                const dateString = currentDate.toISOString().split('T')[0];
+                const dayName = currentDate.toLocaleDateString('es-ES', { weekday: 'short' });
+                const dayNumber = currentDate.getDate();
+                const monthName = currentDate.toLocaleDateString('es-ES', { month: 'short' });
+                
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'date-btn border border-outline-variant/40 dark:border-slate-800 p-3 rounded-lg flex flex-col items-center justify-center hover:border-primary dark:hover:border-bright-sky dark:bg-slate-850';
+                btn.dataset.dateString = dateString;
+                btn.dataset.formatted = `${currentDate.toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long' })}`;
+                
+                btn.innerHTML = `
+                    <span class="text-[10px] uppercase font-bold text-slate-400 dark:text-slate-500">${dayName}</span>
+                    <span class="text-lg font-bold text-on-surface dark:text-white leading-tight">${dayNumber}</span>
+                    <span class="text-[10px] text-slate-400 dark:text-slate-500 capitalize">${monthName}</span>
+                `;
+                
+                btn.onclick = () => selectDate(btn, dateString, btn.dataset.formatted);
+                grid.appendChild(btn);
+                daysAdded++;
+            }
+            currentDate.setDate(currentDate.getDate() + 1);
+        }
+    }
+
+    // --- Toast System ---
+    function showToast(message, type = 'success') {
+        const container = document.getElementById('toast-container');
+        const toast = document.createElement('div');
+        toast.className = `flex items-center gap-3 p-4 rounded-xl shadow-lg border transition-all duration-300 transform translate-y-4 opacity-0 pointer-events-auto ${
+            type === 'success' 
+            ? 'bg-green-50 dark:bg-green-950/80 text-green-800 dark:text-green-200 border-green-200 dark:border-green-800' 
+            : 'bg-red-50 dark:bg-red-950/80 text-red-800 dark:text-red-200 border-red-200 dark:border-red-800'
+        }`;
+        
+        const icon = type === 'success' ? 'check_circle' : 'error';
+        
+        toast.innerHTML = `
+            <span class="material-symbols-outlined text-xl shrink-0">${icon}</span>
+            <span class="text-sm font-semibold">${message}</span>
+            <button onclick="this.parentElement.remove()" class="material-symbols-outlined text-base hover:opacity-75 select-none shrink-0 ml-auto">close</button>
+        `;
+        
+        container.appendChild(toast);
+        
+        // Trigger entrance animation
+        setTimeout(() => {
+            toast.classList.remove('translate-y-4', 'opacity-0');
+        }, 10);
+        
+        // Auto remove
+        setTimeout(() => {
+            toast.classList.add('opacity-0', 'translate-y-[-10px]');
+            setTimeout(() => toast.remove(), 300);
+        }, 4000);
+    }
+
+    // --- Theme Switcher ---
+    function initTheme() {
+        const theme = localStorage.getItem('theme') || 'light';
+        const html = document.documentElement;
+        const icon = document.getElementById('theme-icon');
+        
+        if (theme === 'dark') {
+            html.classList.remove('light');
+            html.classList.add('dark');
+            icon.textContent = 'light_mode';
+        } else {
+            html.classList.remove('dark');
+            html.classList.add('light');
+            icon.textContent = 'dark_mode';
+        }
+    }
+
+    function toggleTheme() {
+        const html = document.documentElement;
+        const icon = document.getElementById('theme-icon');
+        
+        if (html.classList.contains('dark')) {
+            html.classList.remove('dark');
+            html.classList.add('light');
+            icon.textContent = 'dark_mode';
+            localStorage.setItem('theme', 'light');
+            showToast('Modo Claro Activado');
+        } else {
+            html.classList.remove('light');
+            html.classList.add('dark');
+            icon.textContent = 'light_mode';
+            localStorage.setItem('theme', 'dark');
+            showToast('Modo Oscuro Activado');
+        }
+    }
+
+    // --- Booking Modal Actions ---
+    function openBookingModal(initialTreatment = "") {
+        const modal = document.getElementById('booking-modal');
+        const content = document.getElementById('booking-modal-content');
+        const backdrop = document.getElementById('booking-modal-backdrop');
+        
+        generateBookingDates();
+        
+        // Reset selections
+        bookingData.treatment = initialTreatment;
+        bookingData.date = "";
+        bookingData.time = "";
+        
+        // If treatment pre-selected, go to step 2 directly
+        if (initialTreatment) {
+            goToStep(2);
+        } else {
+            goToStep(1);
+        }
+        
+        modal.classList.remove('hidden');
+        setTimeout(() => {
+            backdrop.classList.remove('opacity-0');
+            content.classList.remove('scale-95', 'opacity-0');
+        }, 50);
+    }
+
+    function closeBookingModal() {
+        const modal = document.getElementById('booking-modal');
+        const content = document.getElementById('booking-modal-content');
+        const backdrop = document.getElementById('booking-modal-backdrop');
+        
+        backdrop.classList.add('opacity-0');
+        content.classList.add('scale-95', 'opacity-0');
+        
+        setTimeout(() => {
+            modal.classList.add('hidden');
+        }, 300);
+    }
+
+    function goToStep(stepNumber) {
+        // Hide all steps
+        for (let i = 1; i <= 4; i++) {
+            document.getElementById(`step-${i}`).classList.add('hidden');
+        }
+        
+        // Show active step
+        document.getElementById(`step-${stepNumber}`).classList.remove('hidden');
+        
+        // Update headers & counters
+        const stepTitles = [
+            "Paso 1: Seleccionar Tratamiento",
+            "Paso 2: Elegir Fecha y Hora",
+            "Paso 3: Tus Datos",
+            "Paso 4: Confirmación"
+        ];
+        
+        document.getElementById('modal-step-title').textContent = stepTitles[stepNumber - 1];
+        document.getElementById('modal-current-step').textContent = stepNumber;
+        document.getElementById('modal-progress-bar').style.width = `${stepNumber * 25}%`;
+        
+        // Validate buttons on step transition
+        if (stepNumber === 2) {
+            validateStep2Button();
+        }
+    }
+
+    function selectTreatment(treatmentName) {
+        bookingData.treatment = treatmentName;
+        goToStep(2);
+    }
+
+    function selectDate(element, dateStr, formattedDate) {
+        // Clear previous active dates
+        document.querySelectorAll('.date-btn').forEach(btn => {
+            btn.classList.remove('border-primary', 'bg-primary/5', 'dark:border-bright-sky', 'dark:bg-bright-sky/5', 'ring-2', 'ring-primary', 'dark:ring-bright-sky');
+        });
+        
+        element.classList.add('border-primary', 'bg-primary/5', 'dark:border-bright-sky', 'dark:bg-bright-sky/5', 'ring-2', 'ring-primary', 'dark:ring-bright-sky');
+        bookingData.date = dateStr;
+        bookingData.formattedDate = formattedDate;
+        
+        validateStep2Button();
+    }
+
+    function selectTime(timeStr) {
+        document.querySelectorAll('.time-slot').forEach(btn => {
+            btn.classList.remove('border-primary', 'bg-primary/5', 'dark:border-bright-sky', 'dark:bg-bright-sky/5', 'ring-2', 'ring-primary', 'dark:ring-bright-sky');
+        });
+        
+        // Find matching button text
+        const buttons = document.querySelectorAll('.time-slot');
+        for (let btn of buttons) {
+            if (btn.textContent === timeStr) {
+                btn.classList.add('border-primary', 'bg-primary/5', 'dark:border-bright-sky', 'dark:bg-bright-sky/5', 'ring-2', 'ring-primary', 'dark:ring-bright-sky');
+                break;
+            }
+        }
+        
+        bookingData.time = timeStr;
+        validateStep2Button();
+    }
+
+    function validateStep2Button() {
+        const nextBtn = document.getElementById('step-2-next');
+        if (bookingData.date && bookingData.time) {
+            nextBtn.removeAttribute('disabled');
+        } else {
+            nextBtn.setAttribute('disabled', 'true');
+        }
+    }
+
+    function submitBooking() {
+        const name = document.getElementById('booking-name').value.trim();
+        const phone = document.getElementById('booking-phone').value.trim();
+        const email = document.getElementById('booking-email').value.trim();
+        const privacy = document.getElementById('booking-privacy').checked;
+        
+        let valid = true;
+        
+        // Name validation
+        if (name.length < 3) {
+            document.getElementById('error-booking-name').textContent = "Por favor, introduce tu nombre.";
+            document.getElementById('error-booking-name').classList.remove('hidden');
+            valid = false;
+        } else {
+            document.getElementById('error-booking-name').classList.add('hidden');
+        }
+        
+        // Phone validation
+        const phoneRegex = /^[6789]\d{8}$/;
+        if (!phoneRegex.test(phone.replace(/\s/g, ""))) {
+            document.getElementById('error-booking-phone').textContent = "Introduce un número de teléfono válido (9 dígitos).";
+            document.getElementById('error-booking-phone').classList.remove('hidden');
+            valid = false;
+        } else {
+            document.getElementById('error-booking-phone').classList.add('hidden');
+        }
+        
+        // Email validation
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailRegex.test(email)) {
+            document.getElementById('error-booking-email').textContent = "Introduce un correo electrónico correcto.";
+            document.getElementById('error-booking-email').classList.remove('hidden');
+            valid = false;
+        } else {
+            document.getElementById('error-booking-email').classList.add('hidden');
+        }
+        
+        // Privacy check
+        if (!privacy) {
+            document.getElementById('error-booking-privacy').textContent = "Debes aceptar las políticas de privacidad.";
+            document.getElementById('error-booking-privacy').classList.remove('hidden');
+            valid = false;
+        } else {
+            document.getElementById('error-booking-privacy').classList.add('hidden');
+        }
+        
+        if (!valid) return;
+        
+        // Spinner loading effect
+        const spinner = document.getElementById('booking-spinner');
+        spinner.classList.remove('hidden');
+        
+        setTimeout(() => {
+            spinner.classList.add('hidden');
+            
+            // Set values
+            bookingData.name = name;
+            bookingData.phone = phone;
+            bookingData.email = email;
+            
+            // Populate summary screen
+            document.getElementById('summary-treatment').textContent = bookingData.treatment;
+            document.getElementById('summary-date').textContent = bookingData.formattedDate;
+            document.getElementById('summary-time').textContent = `A las ${bookingData.time} horas`;
+            
+            // WhatsApp Link generator
+            const textWhatsApp = encodeURIComponent(`Hola Clínica Bluedental, me gustaría confirmar mi cita reservada para:\nTratamiento: ${bookingData.treatment}\nFecha: ${bookingData.formattedDate}\nHora: ${bookingData.time}\nNombre: ${bookingData.name}\nTeléfono: ${bookingData.phone}`);
+            document.getElementById('btn-success-whatsapp').href = `https://wa.me/34672142200?text=${textWhatsApp}`;
+            
+            // Save to localStorage
+            const prevBookings = JSON.parse(localStorage.getItem('appointments') || '[]');
+            prevBookings.push({ ...bookingData, createdAt: new Date() });
+            localStorage.setItem('appointments', JSON.stringify(prevBookings));
+            
+            goToStep(4);
+            showToast('¡Cita solicitada correctamente!');
+            
+            // Reset input values
+            document.getElementById('booking-name').value = '';
+            document.getElementById('booking-phone').value = '';
+            document.getElementById('booking-email').value = '';
+            document.getElementById('booking-privacy').checked = false;
+        }, 1200);
+    }
+
+    // --- Contact Form Handling ---
+    function handleContactSubmit(event) {
+        event.preventDefault();
+        
+        const name = document.getElementById('contact-name').value.trim();
+        const phone = document.getElementById('contact-phone').value.trim();
+        const email = document.getElementById('contact-email').value.trim();
+        const datePref = document.getElementById('contact-date').value;
+        const timePref = document.getElementById('contact-time-pref').value;
+        const message = document.getElementById('contact-message').value.trim();
+        
+        let valid = true;
+        
+        if (name.length < 3) {
+            document.getElementById('error-name').textContent = "Por favor, escribe tu nombre completo.";
+            document.getElementById('error-name').classList.remove('hidden');
+            valid = false;
+        } else {
+            document.getElementById('error-name').classList.add('hidden');
+        }
+        
+        const phoneRegex = /^[6789]\d{8}$/;
+        if (!phoneRegex.test(phone.replace(/\s/g, ""))) {
+            document.getElementById('error-phone').textContent = "Escribe un número de contacto válido de 9 dígitos.";
+            document.getElementById('error-phone').classList.remove('hidden');
+            valid = false;
+        } else {
+            document.getElementById('error-phone').classList.add('hidden');
+        }
+        
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailRegex.test(email)) {
+            document.getElementById('error-email').textContent = "Introduce un correo válido.";
+            document.getElementById('error-email').classList.remove('hidden');
+            valid = false;
+        } else {
+            document.getElementById('error-email').classList.add('hidden');
+        }
+        
+        // Date validation (optional, but if provided must be future or today)
+        if (datePref) {
+            const selectedDate = new Date(datePref);
+            const today = new Date();
+            today.setHours(0,0,0,0);
+            if (selectedDate < today) {
+                document.getElementById('error-date').textContent = "La fecha seleccionada no puede ser anterior a hoy.";
+                document.getElementById('error-date').classList.remove('hidden');
+                valid = false;
+            } else {
+                document.getElementById('error-date').classList.add('hidden');
+            }
+        } else {
+            document.getElementById('error-date').classList.add('hidden');
+        }
+        
+        if (!valid) return;
+        
+        // Button loading simulation
+        const btn = document.getElementById('contact-submit-btn');
+        const spinner = document.getElementById('btn-spinner');
+        const text = document.getElementById('btn-text');
+        
+        btn.setAttribute('disabled', 'true');
+        spinner.classList.remove('hidden');
+        text.textContent = 'Enviando...';
+        
+        setTimeout(() => {
+            // Save to localStorage
+            const contacts = JSON.parse(localStorage.getItem('contacts') || '[]');
+            contacts.push({ name, phone, email, datePref, timePref, message, date: new Date() });
+            localStorage.setItem('contacts', JSON.stringify(contacts));
+            
+            // Reset form
+            document.getElementById('contact-form').reset();
+            
+            // Restore button
+            btn.removeAttribute('disabled');
+            spinner.classList.add('hidden');
+            text.textContent = 'Enviar solicitud';
+            
+            showToast('¡Mensaje enviado con éxito! Te contactaremos muy pronto.');
+        }, 1000);
+    }
+
+    // --- Virtual Assistant Chatbot Widget Logic ---
+    let chatbotState = 'NORMAL';
+    const chatBookingData = {
+        name: '',
+        phone: '',
+        treatment: '',
+        timePref: '',
+        message: ''
+    };
+
+    function toggleAssistant() {
+        const panel = document.getElementById('assistant-panel');
+        const btn = document.getElementById('assistant-toggle-btn');
+        panel.classList.toggle('hidden');
+        
+        if (!panel.classList.contains('hidden')) {
+            const chatContent = document.getElementById('chat-content');
+            chatContent.scrollTop = chatContent.scrollHeight;
+        }
+    }
+    
+    function addChatMessage(text, sender = 'bot') {
+        const chatContent = document.getElementById('chat-content');
+        const msgDiv = document.createElement('div');
+        
+        if (sender === 'bot') {
+            msgDiv.className = "bg-surface dark:bg-slate-850 p-3 rounded-lg text-on-surface-variant dark:text-slate-200 self-start max-w-[85%] whitespace-pre-line";
+        } else {
+            msgDiv.className = "bg-primary/10 dark:bg-bright-sky/15 border border-primary/20 dark:border-bright-sky/20 p-3 rounded-lg text-primary dark:text-bright-sky ml-auto text-right max-w-[85%] whitespace-pre-line";
+        }
+        
+        msgDiv.textContent = text;
+        chatContent.appendChild(msgDiv);
+        chatContent.scrollTop = chatContent.scrollHeight;
+    }
+    
+    function showBotTyping() {
+        const chatContent = document.getElementById('chat-content');
+        const typingDiv = document.createElement('div');
+        typingDiv.id = 'bot-typing';
+        typingDiv.className = "bg-surface dark:bg-slate-850 p-3 rounded-lg text-on-surface-variant dark:text-slate-400 self-start w-16 flex items-center justify-center gap-1";
+        typingDiv.innerHTML = `
+            <span class="h-2 w-2 bg-slate-400 dark:bg-slate-500 rounded-full animate-bounce"></span>
+            <span class="h-2 w-2 bg-slate-400 dark:bg-slate-500 rounded-full animate-bounce [animation-delay:0.2s]"></span>
+            <span class="h-2 w-2 bg-slate-400 dark:bg-slate-500 rounded-full animate-bounce [animation-delay:0.4s]"></span>
+        `;
+        chatContent.appendChild(typingDiv);
+        chatContent.scrollTop = chatContent.scrollHeight;
+    }
+    
+    function removeBotTyping() {
+        const typing = document.getElementById('bot-typing');
+        if (typing) typing.remove();
+    }
+    
+    function processBotResponse(userMsg) {
+        showBotTyping();
+        const text = userMsg.trim();
+        const textLower = text.toLowerCase();
+        
+        setTimeout(() => {
+            removeBotTyping();
+            
+            // --- State: Collecting Appointment Data Step-by-Step ---
+            if (chatbotState === 'COLLECT_NAME') {
+                chatBookingData.name = text;
+                chatbotState = 'COLLECT_PHONE';
+                addChatMessage(`Encantado de conocerte, ${chatBookingData.name}. ¿A qué número de teléfono te podemos llamar para coordinar la cita?`, 'bot');
+                return;
+            }
+            
+            if (chatbotState === 'COLLECT_PHONE') {
+                const phoneRegex = /^[6789]\d{8}$/;
+                const cleanPhone = text.replace(/\s/g, "");
+                if (!phoneRegex.test(cleanPhone)) {
+                    addChatMessage(`Por favor, introduce un número de teléfono válido de 9 dígitos para que podamos ponernos en contacto contigo.`, 'bot');
+                    return;
+                }
+                chatBookingData.phone = text;
+                chatbotState = 'COLLECT_TREATMENT';
+                addChatMessage(`Perfecto, anotado. ¿Qué tratamiento te interesa? (Por ejemplo: Implantes, Ortodoncia Invisible, Estética Dental, Limpieza, Urgencia, etc.)`, 'bot');
+                return;
+            }
+            
+            if (chatbotState === 'COLLECT_TREATMENT') {
+                chatBookingData.treatment = text;
+                chatbotState = 'COLLECT_TIME';
+                addChatMessage(`¿Qué horario prefieres para asistir a la clínica? Puedes escribir "mañana" (10:00 - 14:00) o "tarde" (16:30 - 20:00).`, 'bot');
+                return;
+            }
+            
+            if (chatbotState === 'COLLECT_TIME') {
+                chatBookingData.timePref = text;
+                chatbotState = 'COLLECT_MESSAGE';
+                addChatMessage(`Por último, ¿quieres dejarnos algún comentario o mensaje adicional? (Si no tienes ninguno, puedes escribir "no")`, 'bot');
+                return;
+            }
+            
+            if (chatbotState === 'COLLECT_MESSAGE') {
+                chatBookingData.message = textLower === 'no' ? '' : text;
+                
+                // Save lead in localStorage contacts
+                const contacts = JSON.parse(localStorage.getItem('contacts') || '[]');
+                contacts.push({
+                    name: chatBookingData.name,
+                    phone: chatBookingData.phone,
+                    email: 'dientesitos@bluedental.com',
+                    datePref: '',
+                    timePref: chatBookingData.timePref,
+                    message: `[CITA DESDE CHATBOT]\nTratamiento: ${chatBookingData.treatment}\nMensaje: ${chatBookingData.message}`,
+                    date: new Date()
+                });
+                localStorage.setItem('contacts', JSON.stringify(contacts));
+                
+                // Reset State
+                chatbotState = 'NORMAL';
+                
+                // Respond success message
+                addChatMessage(`Gracias. La clínica podrá contactar contigo para confirmar la cita. También puedes escribir directamente por WhatsApp para una respuesta más rápida.`, 'bot');
+                
+                // Show floating quick-button to write directly in WhatsApp
+                const chatContent = document.getElementById('chat-content');
+                const btnDiv = document.createElement('div');
+                btnDiv.className = "flex flex-col gap-2 pt-2 self-start w-full";
+                
+                const textWhatsApp = encodeURIComponent(`Hola Clínica Bluedental, he solicitado una cita desde el chat:\nNombre: ${chatBookingData.name}\nTeléfono: ${chatBookingData.phone}\nTratamiento: ${chatBookingData.treatment}\nHorario: ${chatBookingData.timePref}\nComentario: ${chatBookingData.message}`);
+                
+                btnDiv.innerHTML = `
+                    <a href="https://wa.me/34672142200?text=${textWhatsApp}" target="_blank" class="w-fit text-xs bg-[#25D366] text-white px-4 py-2 rounded-full hover:scale-105 transition-all shadow font-bold flex items-center gap-1">
+                        <span class="material-symbols-outlined text-sm">chat</span> Chatear en WhatsApp
+                    </a>
+                `;
+                chatContent.appendChild(btnDiv);
+                chatContent.scrollTop = chatContent.scrollHeight;
+                
+                // Toast alert
+                showToast('¡Cita solicitada a través del chat!');
+                return;
+            }
+            
+            // --- State: NORMAL (Q&A) ---
+            
+            // 1. Check for Dental Emergency/Urgency/Pain
+            const urgencies = ['dolor', 'infeccion', 'infección', 'inflamacion', 'inflamación', 'sangrado', 'sangra', 'daño', 'traumatismo', 'urgencia', 'roto', 'muela', 'flemón', 'flemon'];
+            const hasUrgency = urgencies.some(word => textLower.includes(word));
+            if (hasUrgency) {
+                addChatMessage("Lo más recomendable es que contactes directamente con la clínica o pidas una cita urgente para que un profesional pueda valorar tu caso.", 'bot');
+                return;
+            }
+            
+            // 2. Check for Medical Diagnosis or Prescriptions (No-no rule)
+            const medicalQueries = ['diagnostico', 'diagnóstico', 'receta', 'recetar', 'pastilla', 'medicamento', 'ibuprofeno', 'paracetamol', 'antibiotico', 'antibiótico', 'que me tomo', 'tengo caries', 'curar', 'tratamiento para'];
+            const isMedical = medicalQueries.some(word => textLower.includes(word));
+            if (isMedical) {
+                addChatMessage("Como Dientesitos, el asistente virtual de Blue Dental, no puedo diagnosticar enfermedades ni recetar medicamentos, ni sustituir la opinión de un dentista. Lo más aconsejable es que un profesional revise tu caso en la clínica. ¿Te gustaría agendar una cita para valoración?", 'bot');
+                return;
+            }
+            
+            // 3. Requesting Appointment / Booking
+            if (textLower.includes('cita') || textLower.includes('reservar') || textLower.includes('pedir') || textLower.includes('visita') || textLower.includes('agendar')) {
+                chatbotState = 'COLLECT_NAME';
+                addChatMessage("Perfecto, estaré encantado de ayudarte a coordinar tu cita en Blue Dental. Primero, ¿cuál es tu nombre completo?", 'bot');
+                return;
+            }
+            
+            // 4. Q&A Database Matching
+            let reply = "";
+            
+            if (textLower.includes('horario') || textLower.includes('abierto') || textLower.includes('abre') || textLower.includes('cierra')) {
+                reply = "El horario de nuestra clínica es:\n- Lunes a Miércoles: 10:00–14:00 y 16:30–20:00\n- Jueves: 10:00–13:00\n- Viernes: 10:00–14:00 y 16:30–20:00.\n¿Te gustaría programar una cita para alguno de estos días?";
+            } 
+            else if (textLower.includes('direccion') || textLower.includes('dirección') || textLower.includes('donde') || textLower.includes('dónde') || textLower.includes('villar') || textLower.includes('ubicacion') || textLower.includes('ubicación') || textLower.includes('mapa') || textLower.includes('barcelona') || textLower.includes('guinardo') || textLower.includes('guinardó')) {
+                reply = "Estamos ubicados en Carrer de Villar, 56, Local (El Guinardó, Barcelona). Puedes hacer clic en el mapa de nuestra web para abrir la ubicación exacta en Google Maps o escribirnos por WhatsApp para recibir la dirección directamente.";
+            } 
+            else if (textLower.includes('telefono') || textLower.includes('teléfono') || textLower.includes('llamar') || textLower.includes('contacto') || textLower.includes('whatsapp') || textLower.includes('número') || textLower.includes('numero')) {
+                reply = "Puedes llamarnos directamente al teléfono 931 92 74 06 o escribirnos por WhatsApp al 672 14 22 00. También te puedo ayudar a agendar tu cita aquí mismo.";
+            } 
+            else if (textLower.includes('tratamiento') || textLower.includes('servicios') || textLower.includes('ofrecen') || textLower.includes('hacen')) {
+                reply = "Ofrecemos tratamientos avanzados de odontología en Barcelona:\n- Implantes Dentales\n- Ortodoncia Invisible\n- Estética Dental (Blanqueamiento y Carillas)\n- Prótesis dentales\n- Endodoncias\n- Periodoncia\n- Coronas dentales\n- Limpiezas dentales profesionales\n- Urgencias\n¿Te interesa saber más sobre alguno de ellos?";
+            } 
+            else if (textLower.includes('implante')) {
+                reply = "Los implantes dentales son raíces artificiales de titanio que se colocan en el hueso maxilar para reponer piezas perdidas de forma fija y estética. Ofrecen máxima comodidad y durabilidad. ¿Te gustaría reservar una valoración sin compromiso?";
+            } 
+            else if (textLower.includes('ortodoncia') || textLower.includes('invisalign') || textLower.includes('invisible') || textLower.includes('alineador')) {
+                reply = "Somos especialistas en Ortodoncia Invisible. Utilizamos alineadores transparentes cómodos e higiénicos que alinean tus dientes con total discreción. ¿Quieres pedir una cita para estudiar tu caso?";
+            } 
+            else if (textLower.includes('estetica') || textLower.includes('estética') || textLower.includes('diseño') || textLower.includes('carilla') || textLower.includes('porcelana') || textLower.includes('composite')) {
+                reply = "Realizamos tratamientos de diseño de sonrisa mediante blanqueamiento dental de alta potencia y carillas de porcelana o composite ultra finas para restaurar la armonía y color de tus dientes. ¿Deseas programar una valoración estética?";
+            } 
+            else if (textLower.includes('blanqueamiento') || textLower.includes('blanquear') || textLower.includes('blanco')) {
+                reply = "Ofrecemos blanqueamiento dental profesional en clínica de alta eficacia para aclarar varios tonos y devolver el brillo a tu sonrisa de manera segura. ¿Te gustaría agendar una cita?";
+            } 
+            else if (textLower.includes('protesis') || textLower.includes('prótesis') || textLower.includes('dentadura') || textLower.includes('falsa')) {
+                reply = "Diseñamos prótesis dentales fijas y removibles de alta precisión y calidad para devolverte la masticación y la estética dental de forma cómoda.";
+            } 
+            else if (textLower.includes('endodoncia') || textLower.includes('nervio') || textLower.includes('matar')) {
+                reply = "La endodoncia consiste en desvitalizar y limpiar los conductos de un diente dañado por caries profundas o golpes para evitar su pérdida. Se realiza bajo anestesia local de forma totalmente indolora.";
+            } 
+            else if (textLower.includes('periodoncia') || textLower.includes('encías') || textLower.includes('encias') || textLower.includes('hueso') || textLower.includes('gingivitis') || textLower.includes('periodontitis')) {
+                reply = "Tratamos los problemas de encías (gingivitis y periodontitis) para frenar la pérdida de soporte óseo y asegurar la estabilidad de tus dientes. Si te sangran las encías, te recomendamos una valoración de encías.";
+            } 
+            else if (textLower.includes('corona') || textLower.includes('funda') || textLower.includes('diente fundido')) {
+                reply = "Las coronas dentales o fundas protegen y devuelven la fuerza y estética natural a piezas dentales muy dañadas o debilitadas.";
+            } 
+            else if (textLower.includes('limpieza') || textLower.includes('higiene') || textLower.includes('limpiar') || textLower.includes('sarro')) {
+                reply = "Una higiene o limpieza dental profesional elimina el sarro y la placa bacteriana acumulados que el cepillado diario no alcanza, previniendo caries y mal aliento. Se aconseja al menos una vez al año.";
+            } 
+            else {
+                // Not found response
+                reply = "No tengo esa información exacta ahora mismo, pero puedo ayudarte a contactar con la clínica para confirmarlo.";
+            }
+            
+            addChatMessage(reply, 'bot');
+        }, 1000);
+    }
+    
+    function handleSuggestionClick(choice) {
+        addChatMessage(choice, 'user');
+        
+        let responseQuery = choice;
+        if (choice === 'Pedir una Cita') responseQuery = 'cita';
+        if (choice === 'Tratamientos') responseQuery = 'tratamiento';
+        if (choice === 'Horarios y Ubicación') responseQuery = 'horario';
+        
+        processBotResponse(responseQuery);
+    }
+    
+    function handleChatSubmit(event) {
+        event.preventDefault();
+        const input = document.getElementById('chat-input');
+        const text = input.value.trim();
+        
+        if (!text) return;
+        
+        addChatMessage(text, 'user');
+        input.value = '';
+        
+        processBotResponse(text);
+    }
+
+    // --- Active Link Observer & Scroll Animation ---
+    function initScrollInteractions() {
+        // Section highlighting in header based on scroll
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav-link');
+        
+        const observerOptions = {
+            root: null,
+            rootMargin: '-30% 0px -60% 0px', // focused view area
+            threshold: 0
+        };
+        
+        const sectionObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const id = entry.target.getAttribute('id');
+                    
+                    navLinks.forEach(link => {
+                        link.classList.remove('text-primary', 'dark:text-bright-sky', 'font-bold', 'border-b-2', 'border-primary', 'dark:border-bright-sky');
+                        link.classList.add('text-on-surface-variant', 'dark:text-slate-300');
+                        
+                        if (link.getAttribute('href') === `#${id}`) {
+                            link.classList.add('text-primary', 'dark:text-bright-sky', 'font-bold', 'border-b-2', 'border-primary', 'dark:border-bright-sky');
+                            link.classList.remove('text-on-surface-variant', 'dark:text-slate-300');
+                        }
+                    });
+                }
+            });
+        }, observerOptions);
+        
+        sections.forEach(section => {
+            sectionObserver.observe(section);
+        });
+
+        // Scroll Reveal interactions
+        const revealElements = document.querySelectorAll('.reveal');
+        
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    revealObserver.unobserve(entry.target); // Reveal only once
+                }
+            });
+        }, {
+            root: null,
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        });
+        
+        revealElements.forEach(el => {
+            revealObserver.observe(el);
+        });
+
+        // Header padding shrink on scroll
+        const header = document.getElementById('main-header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('py-2', 'shadow-md');
+                header.classList.remove('py-4');
+            } else {
+                header.classList.remove('py-2', 'shadow-md');
+                header.classList.add('py-4');
+            }
+        });
+    }
+
+    // --- Smooth Scrolling for Navigation Links ---
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('href');
+            if (targetId === '#') return;
+            
+            const targetElement = document.querySelector(targetId);
+            if (targetElement) {
+                window.scrollTo({
+                    top: targetElement.offsetTop - 80, // header margin correction
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+
+    // --- Initialization ---
+    window.addEventListener('DOMContentLoaded', () => {
+        initTheme();
+        initScrollInteractions();
+        
+        // Restrict contact datepicker to today or future dates
+        const contactDateInput = document.getElementById('contact-date');
+        if (contactDateInput) {
+            contactDateInput.min = new Date().toISOString().split('T')[0];
+        }
+    });
+</script>
+
+</body>
+</html>
